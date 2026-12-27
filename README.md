@@ -4,6 +4,32 @@
 
 Sou professor da rede estadual paulista em Campinas. Desenvolvo jogos e simulações para que meus alunos possam **testar ideias, comparar estratégias e explicar como chegaram a uma resposta**. Também oriento projetos de iniciação científica e preparo estudantes para olimpíadas de matemática.
 
+## Estratégias, desenhos e padrões
+
+[![Chocolate Envenenado](chocolate.png)](https://davicardosoprof.github.io/chocolate-envenenado/)
+
+**O que uma resposta em espelho garante?** Deixe o L na tela. Peça à dupla que jogue três vezes a partir dessa posição, trocando quem começa. A estratégia funciona se o adversário retirar vários pedaços?
+
+[Jogar agora](https://chocolate-envenenado.vercel.app/) · [Jogar depois de B2](https://chocolate-envenenado.vercel.app/#54-11) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#chocolate-envenenado)
+
+[![Triângulo Proibido](triangulos.png)](https://davicardosoprof.github.io/triangulo-proibido/)
+
+**Com seis pontos, dá para terminar sem triângulos?** Comece com cinco pontos. Pinte de azul os lados de um pentágono e de vermelho as diagonais. Adicione um sexto ponto e tente manter a regra.
+
+[Jogar agora](https://triangulo-proibido.vercel.app/) · [Abrir a sétima jogada](https://triangulo-proibido.vercel.app/#6-AC-BD-CE-DF-AB-AF) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#triangulo-proibido)
+
+[![Círculos de Fourier](epiciclos.png)](https://davicardosoprof.github.io/circulos-de-fourier/)
+
+**Velocidade e detalhe têm o mesmo efeito?** Peça que uma dupla altere apenas a velocidade e outra apenas o número de círculos. Comparem os traços depois de uma volta completa.
+
+[Abrir o ateliê](https://circulos-de-fourier.vercel.app/) · [Desenhar com 24 círculos](https://circulos-de-fourier.vercel.app/#0-24) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#circulos-de-fourier)
+
+[![Círculo Ártico](dominos.png)](https://davicardosoprof.github.io/circulo-artico/)
+
+**Se cada sorteio muda, por que o círculo reaparece?** Peça a três grupos que gerem amostras independentes da mesma ordem. Compare as cores das peças no centro e a posição das regiões uniformes. Repita com uma ordem maior.
+
+[Explorar o diamante](https://circulo-artico.vercel.app/) · [Abrir a ordem 48](https://circulo-artico.vercel.app/#48-17) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#circulo-artico)
+
 ## Quatro investigações para a turma
 
 [![Jogo do Caos](sierpinski.png)](https://davicardosoprof.github.io/jogo-do-caos/)
