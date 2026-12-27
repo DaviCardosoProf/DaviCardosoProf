@@ -18,6 +18,16 @@ Sou professor da rede estadual paulista em Campinas. Desenvolvo jogos e simulaç
 
 [Abrir Jogo da Vida](https://jogo-da-vida-inky.vercel.app/) · [Experimentar duas gerações](https://davicardosoprof.github.io/jogo-da-vida/) · [Imprimir atividade de Robótica](https://davicardosoprof.github.io/materiais/#jogo-da-vida)
 
-## Para a gincana
+## Duas ideias para a gincana
 
-No [Show do Burrão](https://davicardosoprof.github.io/show-do-burrao/), organize as equipes e use as explicações de cada pergunta para conversar sobre as respostas. Na [edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/), compare os diferentes caminhos que levam à mesma solução.
+[![Show do Burrão · Quiz em equipes](classico.png)](https://davicardosoprof.github.io/show-do-burrao/)
+
+**O que há no meio do ovo?** Faça uma votação com placas. Antes de conferir a resposta, convide duas equipes a defender interpretações diferentes.
+
+[Jogar Show do Burrão](https://show-do-burrao.vercel.app/) · [Testar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/) · [Imprimir atividade de leitura](https://davicardosoprof.github.io/materiais/#show-do-burrao)
+
+[![Show do Burrão · Edição Matemática](matematica.png)](https://davicardosoprof.github.io/show-do-burrao/matematica/)
+
+**Um número pode aumentar se apagarmos uma letra?** Compare IV e VI. Peça que as equipes expliquem o papel da posição de cada símbolo e testem a ideia em IX e XI.
+
+[Jogar a edição Matemática](https://show-do-burrao-matematica.vercel.app/) · [Testar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/matematica/) · [Imprimir atividade de números romanos](https://davicardosoprof.github.io/materiais/#show-do-burrao-matematica)
