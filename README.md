@@ -31,3 +31,17 @@ Sou professor da rede estadual paulista em Campinas. Desenvolvo jogos e simulaç
 **Um número pode aumentar se apagarmos uma letra?** Compare IV e VI. Peça que as equipes expliquem o papel da posição de cada símbolo e testem a ideia em IX e XI.
 
 [Jogar a edição Matemática](https://show-do-burrao-matematica.vercel.app/) · [Testar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/matematica/) · [Imprimir atividade de números romanos](https://davicardosoprof.github.io/materiais/#show-do-burrao-matematica)
+
+## Laboratórios de matemática
+
+[![Explorador de Fractais](fractais.png)](https://davicardosoprof.github.io/explorador-de-fractais/)
+
+**Mais triângulos significam mais área?** Retire o centro de cada triângulo e peça à turma que descubra quando a parte colorida fica menor que a metade da figura original.
+
+[Explorar seis fractais](https://explorador-de-fractais.vercel.app/) · [Testar a regra](https://davicardosoprof.github.io/explorador-de-fractais/#como-jogar) · [Imprimir atividade de Geometria](https://davicardosoprof.github.io/materiais/#explorador-de-fractais)
+
+[![Formiga de Langton](langton.png)](https://davicardosoprof.github.io/formiga-de-langton/)
+
+**Por que a formiga muda de rumo na quinta jogada?** Desenhe os quatro primeiros passos no quadro. Depois, avance até a estrada e compare o deslocamento da formiga a cada 104 passos.
+
+[Simular a formiga](https://formiga-de-langton.vercel.app/) · [Prever a quinta jogada](https://davicardosoprof.github.io/formiga-de-langton/#como-jogar) · [Imprimir atividade de Lógica](https://davicardosoprof.github.io/materiais/#formiga-de-langton)
