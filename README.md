@@ -4,6 +4,20 @@
 
 Sou professor da rede estadual paulista em Campinas. Desenvolvo jogos e simulações para que meus alunos possam **testar ideias, comparar estratégias e explicar como chegaram a uma resposta**. Também oriento projetos de iniciação científica e preparo estudantes para olimpíadas de matemática.
 
+## Dois tabuleiros para investigar
+
+[![Desafio das Oito Damas](damas.png)](https://davicardosoprof.github.io/desafio-das-oito-damas/)
+
+**Duas soluções que são reflexos contam como uma ou duas?** Comece com quatro damas. Compare as propostas da turma e use a coleção para testar giros e reflexos.
+
+[Iniciar desafio](https://desafio-das-oito-damas.vercel.app/) · [Começar em a2](https://desafio-das-oito-damas.vercel.app/#4/c/0/8) · [Imprimir atividade de simetria](https://davicardosoprof.github.io/materiais/#desafio-das-oito-damas)
+
+[![Jogo da Velha Topológico](topologia.png)](https://davicardosoprof.github.io/jogo-da-velha-topologico/)
+
+**Como uma diagonal pode sair pela direita e continuar pela esquerda?** Projete as mesmas cinco jogadas em quatro superfícies. Peça aos alunos que tracem a linha vencedora antes de girar o modelo.
+
+[Jogar em dupla](https://jogo-da-velha-topologico.vercel.app/) · [Investigar 3 → 4 → 8](https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-) · [Imprimir atividade de topologia](https://davicardosoprof.github.io/materiais/#jogo-da-velha-topologico)
+
 ## Duas perguntas para abrir a aula
 
 [![Stop Algébrico · Cronômetro e peças com x + y](stop.png)](https://davicardosoprof.github.io/stop-algebrico/)
