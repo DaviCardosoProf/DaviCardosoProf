@@ -4,6 +4,32 @@
 
 Sou professor da rede estadual paulista em Campinas. Desenvolvo jogos e simulações para que meus alunos possam **testar ideias, comparar estratégias e explicar como chegaram a uma resposta**. Também oriento projetos de iniciação científica e preparo estudantes para olimpíadas de matemática.
 
+## Quatro investigações para a turma
+
+[![Jogo do Caos](sierpinski.png)](https://davicardosoprof.github.io/jogo-do-caos/)
+
+**O acaso pode desenhar a mesma figura?** Peça a duas duplas que façam sorteios independentes. Sobreponham os desenhos e procurem regiões que ficaram vazias nas duas tentativas.
+
+[Abrir o jogo](https://jogo-do-caos-kohl.vercel.app/) · [Simular a estrela](https://jogo-do-caos-kohl.vercel.app/#5-50-2-c9ff54-00ffc3-01bdec-238bff-38ffe7) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#jogo-do-caos)
+
+[![Problema das Luzes](lampada.png)](https://davicardosoprof.github.io/problema-das-luzes/)
+
+**Acender mais luzes pode ajudar?** Abra Órbita e registre a quantidade de luzes acesas. Peça uma previsão antes de mostrar o primeiro passo da solução guiada.
+
+[Apagar as luzes](https://problema-das-luzes.vercel.app/) · [Resolver Órbita](https://problema-das-luzes.vercel.app/#5-0-15259182) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#problema-das-luzes)
+
+[![Desafio dos Quatro Cavalos](cavalos.png)](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/)
+
+**Por que a troca exige 16 saltos?** Peça aos alunos que tracem as ligações do tabuleiro. Marquem as quatro peças no ciclo e comparem a ordem das cores antes e depois da troca.
+
+[Trocar as peças](https://desafio-dos-quatro-cavalos.vercel.app/) · [Abrir a troca de lados](https://desafio-dos-quatro-cavalos.vercel.app/#p.p...b.b-b.b...p.p) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#desafio-dos-quatro-cavalos)
+
+[![Travessia do Rio](barqueira.png)](https://davicardosoprof.github.io/travessia-do-rio/)
+
+**Por que a cabra precisa voltar?** Peça às duplas que anotem quem ficou em cada margem depois de cada viagem. Identifiquem o momento em que voltar com um passageiro permite avançar.
+
+[Iniciar travessia](https://travessia-do-rio.vercel.app/) · [Continuar após a primeira volta](https://travessia-do-rio.vercel.app/#0-7-1-36-2.0) · [Imprimir atividade](https://davicardosoprof.github.io/materiais/#travessia-do-rio)
+
 ## Dois tabuleiros para investigar
 
 [![Desafio das Oito Damas](damas.png)](https://davicardosoprof.github.io/desafio-das-oito-damas/)
