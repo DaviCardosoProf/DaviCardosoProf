@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://davicardosoprof.github.io/"><strong>Portfólio</strong></a> ·
   <a href="https://davicardosoprof.github.io/sobre/">Currículo</a> ·
-  <a href="https://davicardosoprof.github.io/curriculo.pdf?v=3">PDF</a> ·
+  <a href="https://davicardosoprof.github.io/curriculo.pdf?v=4">PDF</a> ·
   <a href="https://lattes.cnpq.br/2995972630319162">Lattes</a>
 </p>
 
@@ -40,8 +40,12 @@ Sou professor de **Matemática** na rede estadual de São Paulo, em Campinas. Li
 
 ## Aplicações
 
+<p align="center">
+  <a href="https://davicardosoprof.github.io/urna-estudantil/"><picture><source media="(max-width: 615px), (min-width: 768px) and (max-width: 985px)" srcset="compacto/urna-estudantil.png"><img width="100%" src="urna-estudantil.png" alt="Urna Estudantil · Conheça a aplicação para eleições do grêmio"></picture></a>
+</p>
+
+- **[Urna Estudantil](https://davicardosoprof.github.io/urna-estudantil/)** organiza a eleição do grêmio em várias urnas, da inscrição das chapas à apuração. [Abrir a Urna](https://urna-estudantil-oficial.vercel.app/) · [Guia visual](https://davicardosoprof.github.io/urna-estudantil/#como-usar) · [Código](https://github.com/DaviCardosoProf/urna-estudantil)
 - **Conselho-Web** reúne notas, frequência e resultados da Prova Paulista por turma e bimestre.
-- **Urna Estudantil** registra os votos nas eleições do grêmio e apura os resultados por turno.
 - **NEXO Escolar** organiza o histórico de tutorias, ocorrências e convocações de responsáveis.
 - **Plataforma ETECs** oferece provas anteriores, simulados personalizados e relatórios por disciplina.
 
